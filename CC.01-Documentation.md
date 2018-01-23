@@ -2,7 +2,9 @@
 
 # Summary
 
-	The Crappy Crawler is a $30 Maisto R/C car which I took apart and reconfigured to become a self driving R/C car. The setup includes the RC car, an Arduino, an old Android phone I had laying around, and a laptop to run the neural network. This project utilizes some machine learning concepts that I learned from the web, and through taking Andrew Ng’s Machine Learning Course. 
+
+The Crappy Crawler is a $30 Maisto R/C car which I took apart and reconfigured to become a self driving R/C car. The setup includes the RC car, an Arduino, an old Android phone I had laying around, and a laptop to run the neural network. This project utilizes some machine learning concepts that I learned from the web, and through taking Andrew Ng’s Machine Learning Course. 
+
 The Crappy Crawler is dubbed thee because of its terrible steering design, loppy/notchy suspension, and weak powertrain. When I say weak, I mean that once the battery voltage drops by 1V; it’s basically dead. I would advise against this model for a project like this. 
 
 # Set up

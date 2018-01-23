@@ -23,17 +23,20 @@ Resistors
 
 RC Car Breakdown
 
-Circuit Design
-RC CAR WIRE LEADS:
-	Red : 		+ 9V
-	Black : 	- 9V
-Green : 	M1 + 
-	White : 	M1 - 
-	Blue :  		M2 +
-	Yellow : 	M2 - 
+## Circuit Design
+![Circuit Diagram](https://github.com/alistair-mclean/crappy-crawler/blob/master/res/CrappyCrawlerWiringDiagram.PNG?raw=true)
+![Exposed Circuit](https://github.com/alistair-mclean/crappy-crawler/blob/master/res/20171119_002115.jpg?raw=true)
 
-	ARDUINO WIRE LEADS:
-	Green : 	M1 + 
-	White : 	M1 - 
-	Blue :  		M2 +
-	Yellow : 	M2 - 
+RC CAR WIRE LEADS:
+	* Red : 	+ 9V
+	* Black : 	- 9V
+        * Green : 	M1 + 
+	* White : 	M1 - 
+	* Blue :  	M2 +
+	* Yellow : 	M2 - 
+
+ARDUINO WIRE LEADS:
+	* Green : 	M1 + 
+	* White : 	M1 - 
+	* Blue :  	M2 +
+	* Yellow : 	M2 - 

@@ -28,15 +28,16 @@ RC Car Breakdown
 ![Exposed Circuit](https://github.com/alistair-mclean/crappy-crawler/blob/master/res/20171119_002115.jpg?raw=true)
 
 RC CAR WIRE LEADS:
-	* Red : 	+ 9V
-	* Black : 	- 9V
-        * Green : 	M1 + 
-	* White : 	M1 - 
-	* Blue :  	M2 +
-	* Yellow : 	M2 - 
+* Red : 	+ 9V
+* Black : 	- 9V
+* Green : 	M1 + 
+* White : 	M1 - 
+* Blue :  	M2 +
+* Yellow : 	M2 - 
 
 ARDUINO WIRE LEADS:
-	* Green : 	M1 + 
-	* White : 	M1 - 
-	* Blue :  	M2 +
-	* Yellow : 	M2 - 
+* Green : 	M1 + 
+* White : 	M1 - 
+* Blue :  	M2 +
+* Yellow : 	M2 - 
+
